@@ -12,20 +12,28 @@ for path in sorted(glob.glob(os.path.join(here, '*.ipynb'))):
     name = os.path.basename(path)
     url = f'https://colab.research.google.com/github/{user}/{repo}/blob/{branch}/{quote(name, safe="")}'
     rows.append(f'| {titles[name[:2]]} | [![Open In Colab]({badge})]({url}) |')
-readme = f"""# 《深度学习入门：基于Python的理论与实现》Jupyter Notebook（中文版）
+readme = f"""# 深度学习入门 · 动手笔记（Jupyter Notebook）
 
-本仓库是 [WegraLee/deep-learning-from-scratch](https://github.com/WegraLee/deep-learning-from-scratch) 所提供的 Jupyter Notebook（韩语）的中文翻译版。
-只翻译了标题、说明、代码注释和输出文字，代码本身与原版相同。
+配合《深度学习入门：基于Python的理论与实现》（斋藤康毅 著）学习用的 8 章 Colab 笔记。
+面向零基础读者：每章按书的目录逐节组织，先用生活中的例子讲直观含义，再给公式并逐个解释符号，配上手算例子和可以直接运行的代码。
+每节末尾有“💡 延伸”介绍相关的补充知识（包括书出版之后的新发展），并有“动手试试”小练习（参考答案默认折叠）；章末附本章小结和常见疑问。
 
-## Jupyter Notebook
-点击下面的链接，即可在 Google Colab 中运行对应章节的 notebook。
+## 在 Google Colab 中打开
+点击按钮即可在 Colab 中运行对应章节（无需安装任何东西）。
 
 | 章 | 在 Google Colab 中打开 |
 | :--- | :--- |
 """ + '\n'.join(rows) + """
 
-## 许可证
-原书代码采用 MIT 许可证，见 [LICENSE.md](LICENSE.md)。
+## 使用说明
+- 从上到下依次运行即可。第 3 章起会自动下载 MNIST 数据集和预训练权重。
+- 想保存自己的修改：在 Colab 中选择“文件 → 在云端硬盘中保存一份副本”。
+- 第 6～8 章的训练单元比较耗时，可以在 Colab 里把运行时切换为 GPU，或调小 epoch 数。
+
+## 代码来源与许可证
+- notebook 中的示例代码来自原书官方代码仓库 [oreilly-japan/deep-learning-from-scratch](https://github.com/oreilly-japan/deep-learning-from-scratch)（MIT 许可证，Copyright (c) 2016 Koki Saitoh），见 [LICENSE.md](LICENSE.md)。
+- 运行时下载的数据集和权重文件来自 [WegraLee/deep-learning-from-scratch](https://github.com/WegraLee/deep-learning-from-scratch)。
+- 说明文字为本仓库原创，仅供学习参考；完整内容请阅读原书。
 """
 open(os.path.join(here, 'README.md'), 'w').write(readme)
 print(readme)
