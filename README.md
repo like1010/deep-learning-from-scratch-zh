@@ -26,7 +26,8 @@
 - 从上到下依次运行，或用菜单“代码执行程序 → 全部运行”。第 3 章起会自动下载 MNIST 数据集和预训练权重。
 - 看到 `NameError: name ... is not defined`，说明前面的单元还没运行；Colab 断开重连后也要从头再运行一遍。
 - 想保存自己的修改：在 Colab 中选择“文件 → 在云端硬盘中保存一份副本”。
-- 第 4、6～8 章的训练单元比较耗时（标有 ⏱），运行时左边会转圈，耐心等它结束；嫌慢可以调小 epoch 数。
+- 训练单元比较耗时（标有 ⏱），运行时左边会转圈，耐心等它结束；嫌慢可以调小 epoch 数。
+- 整章“全部运行”的时间（Colab 免费版实测）：第 1～3 章各不到 1 分钟，第 4 章约 6 分钟，第 5 章约 1 分钟，第 6 章约 14 分钟，第 7 章约 8 分钟，第 8 章约 3 分钟。
 
 ## 代码来源与许可证
 - notebook 中的示例代码来自原书官方代码仓库 [oreilly-japan/deep-learning-from-scratch](https://github.com/oreilly-japan/deep-learning-from-scratch)（MIT 许可证，Copyright (c) 2016 Koki Saitoh），见 [LICENSE.md](LICENSE.md)。
