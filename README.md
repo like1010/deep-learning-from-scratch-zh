@@ -1,8 +1,12 @@
 # 深度学习入门 · 动手笔记（Jupyter Notebook）
 
 配合《深度学习入门：基于Python的理论与实现》（斋藤康毅 著）学习用的 8 章 Colab 笔记。
-面向零基础读者：每章按书的目录逐节组织，先用生活中的例子讲直观含义，再给公式并逐个解释符号，配上手算例子和可以直接运行的代码。
-每节末尾有“💡 延伸”介绍相关的补充知识（包括书出版之后的新发展），并有“动手试试”小练习（参考答案默认折叠）；章末附本章小结和常见疑问。
+面向**完全零基础**的读者，按书的目录逐节讲解：
+- 每节先用**一句话**说清讲什么，再用**生活中的例子**讲直观含义，能用表格就不用公式；
+- 公式都放进“📐 想看公式（可以跳过）”折叠框，不看也不影响往下学；
+- 新术语当场用“📖 新词”解释，每章开头有新词表；
+- 代码几乎每一行都有中文注释，运行前说明“这段代码做什么”，运行后说明“你会看到”；
+- 每节结尾有“记住这一点就够了”，另有“💡 延伸”“动手试试”（答案折叠）、本章小结和常见疑问。
 
 ## 在 Google Colab 中打开
 点击按钮即可在 Colab 中运行对应章节（无需安装任何东西）。
@@ -19,9 +23,10 @@
 | 第8章 深度学习 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/like1010/deep-learning-from-scratch-zh/blob/main/08_%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0.ipynb) |
 
 ## 使用说明
-- 从上到下依次运行即可。第 3 章起会自动下载 MNIST 数据集和预训练权重。
+- 从上到下依次运行，或用菜单“代码执行程序 → 全部运行”。第 3 章起会自动下载 MNIST 数据集和预训练权重。
+- 看到 `NameError: name ... is not defined`，说明前面的单元还没运行；Colab 断开重连后也要从头再运行一遍。
 - 想保存自己的修改：在 Colab 中选择“文件 → 在云端硬盘中保存一份副本”。
-- 第 6～8 章的训练单元比较耗时，可以在 Colab 里把运行时切换为 GPU，或调小 epoch 数。
+- 第 4、6～8 章的训练单元比较耗时（标有 ⏱），运行时左边会转圈，耐心等它结束；嫌慢可以调小 epoch 数。
 
 ## 代码来源与许可证
 - notebook 中的示例代码来自原书官方代码仓库 [oreilly-japan/deep-learning-from-scratch](https://github.com/oreilly-japan/deep-learning-from-scratch)（MIT 许可证，Copyright (c) 2016 Koki Saitoh），见 [LICENSE.md](LICENSE.md)。
